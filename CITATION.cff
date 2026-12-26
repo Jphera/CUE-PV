@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "CUE-PV: core code for 'Urban redevelopment can rival climate warming in reducing rooftop solar share'"
+type: software
+version: 4.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/Jphera/CUE-PV"
+authors:
+  - name: "CUE-PV contributors"
+keywords:
+  - rooftop photovoltaics
+  - urban redevelopment
+  - climate warming
+  - urban building energy modeling
+  - WRF
+  - EnergyPlus

@@ -1,0 +1,15 @@
+{
+  "title": "CUE-PV: core code for 'Urban redevelopment can rival climate warming in reducing rooftop solar share'",
+  "upload_type": "software",
+  "version": "4.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Core methods of CUE-PV (Co-evolving Urban Energy and Photovoltaics): the building-by-building future-city generator, rooftop PV generation, attribution of the rooftop PV share to four drivers, transfer of the responses to other cities with the warming-equivalent growth, and uncertainty and evaluation methods. The archive contains code, configuration, documentation, tests and a synthetic example. It contains no research data.</p>",
+  "creators": [
+    {"name": "CUE-PV contributors"}
+  ],
+  "keywords": ["rooftop photovoltaics", "urban redevelopment", "climate warming", "urban building energy modeling", "WRF", "EnergyPlus"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/Jphera/CUE-PV", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

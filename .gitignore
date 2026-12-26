@@ -1,0 +1,25 @@
+# code only: no input data, results or figures
+data/
+outputs/
+out*/
+*.csv
+*.xlsx
+*.parquet
+*.feather
+*.nc
+*.epw
+*.idf
+*.zip
+*.pdf
+*.png
+*.svg
+*.docx
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+scenario	climate	pv_layout	no_pv_reference
+S1	present	none	-
+S2	present	lcz_differentiated	S1
+S3	+2 K global warming level	none	-
+S4	+2 K global warming level	lcz_differentiated	S3
+S5	+4 K global warming level	none	-
+S6	+4 K global warming level	uniform_35	S5
+S7	+4 K global warming level	lcz_differentiated	S5
+S8	+4 K global warming level	high_deployment	S5
+S9	+2 K global warming level	uniform_35	S3
+S10	+2 K global warming level	high_deployment	S3

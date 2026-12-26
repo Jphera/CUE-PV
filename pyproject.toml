@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuepv"
+version = "4.0.0"
+description = "CUE-PV: rooftop photovoltaics, urban redevelopment and climate warming"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "shapely>=2.0"]
+
+[project.optional-dependencies]
+yield = ["pvlib>=0.10"]
+test = ["pytest>=7", "pyyaml>=6"]
+
+[tool.setuptools]
+packages = ["cuepv", "cuepv.generator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

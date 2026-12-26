@@ -1,0 +1,17 @@
+# Panel area / roof footprint by building function (Supplementary Table 6).
+# Categories are assigned by the user from building function and height (high-rise: 30 m or more; residential mid-rise:
+# 10-30 m; residential low-rise: below 10 m).
+government:             {lcz_differentiated: 0.35, uniform: 0.35, high_deployment: 0.65}
+school:                 {lcz_differentiated: 0.33, uniform: 0.35, high_deployment: 0.60}
+hospital:               {lcz_differentiated: 0.28, uniform: 0.35, high_deployment: 0.50}
+office_high_rise:       {lcz_differentiated: 0.20, uniform: 0.35, high_deployment: 0.60}
+office_other:           {lcz_differentiated: 0.21, uniform: 0.35, high_deployment: 0.60}
+retail:                 {lcz_differentiated: 0.17, uniform: 0.35, high_deployment: 0.50}
+hotel:                  {lcz_differentiated: 0.16, uniform: 0.35, high_deployment: 0.45}
+residential_high_rise:  {lcz_differentiated: 0.18, uniform: 0.35, high_deployment: 0.55}
+residential_mid_rise:   {lcz_differentiated: 0.20, uniform: 0.35, high_deployment: 0.60}
+residential_low_rise:   {lcz_differentiated: 0.16, uniform: 0.35, high_deployment: 0.50}
+industry_flat_roof:     {lcz_differentiated: 0.38, uniform: 0.35, high_deployment: 0.75}
+industry_sloped_roof:   {lcz_differentiated: 0.35, uniform: 0.35, high_deployment: 0.70}
+storage:                {lcz_differentiated: 0.40, uniform: 0.35, high_deployment: 0.80}
+default:                {lcz_differentiated: 0.20, uniform: 0.35, high_deployment: 0.60}

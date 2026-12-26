@@ -1,0 +1,13 @@
+# Rules of the two redevelopment pathways (Supplementary Note 3). Keys follow cuepv.generator.PathwayRules and LayoutRules;
+# values that are not listed keep their defaults. Population, floor area per resident, GDP and the demolition volume of the
+# renewal program are inputs (docs/inputs.md).
+plan_consistent:
+  demolition_factor: 3.0
+  replacement_intensity: 2.5
+  added_stories: 2
+  layout: {max_stories: 12}
+accelerated_renewal:
+  demolition_factor: 6.0
+  replacement_intensity: 3.0
+  added_stories: 3
+  layout: {max_stories: 16}
