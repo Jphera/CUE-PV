@@ -47,12 +47,6 @@ The urban-climate and building simulations need WRF v4.5.2 and EnergyPlus, which
 
 The building data of the study are licensed and are not included, and neither are outputs derived from them at building or grid level. Source Data for the figures are published with the article. The article lists the open data sets behind the global analysis. Scripts that operate directly on the licensed building data are available from the corresponding authors on reasonable request.
 
-## Changes in 4.0.0
-
-- The research scripts are replaced by a self-contained package with tests and a synthetic example.
-- The transfer separates the loss of roof area from new shade, adds the warming-equivalent growth and the geometric baseline, and fits elasticities to floor area at 3 m per story.
-- Plotting, data-download and data-specific scripts are no longer part of the repository.
-
 ## Citation
 
 Please cite the article. Citation metadata are in `CITATION.cff`.
